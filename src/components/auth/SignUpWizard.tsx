@@ -133,7 +133,7 @@ export function SignUpWizard() {
       }
       toast('account created successfully', 'success');
       // Redirect to dashboard or sign in
-      window.location.href = '/signin';
+      window.location.href = '/auth/signin';
     } catch {
       toast('something went wrong');
     } finally {
