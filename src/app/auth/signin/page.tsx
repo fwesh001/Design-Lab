@@ -20,7 +20,7 @@ export default function SignInPage() {
         {/* Sign up link */}
         <p className="text-center text-sm text-neutral-500 mt-6">
           Don't have an account?{' '}
-          <Link href="/signup" className="text-primary-500 hover:text-primary-600 font-medium transition-colors">
+          <Link href="/auth/signup" className="text-primary-500 hover:text-primary-600 font-medium transition-colors">
             Create one
           </Link>
         </p>
