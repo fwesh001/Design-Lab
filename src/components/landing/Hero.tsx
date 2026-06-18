@@ -49,12 +49,12 @@ export function Hero() {
           <div 
             className="animate-fade-in-up animation-delay-300 flex flex-col sm:flex-row gap-4 mt-8"
           >
-            <Link 
+            <a 
               href="/signup"
               className="px-8 py-3 bg-primary-500 text-white font-semibold rounded-lg hover:bg-primary-600 transition-colors"
             >
               Get Started
-            </Link>
+            </a>
             <Link 
               href="#features"
               className="px-8 py-3 border-2 border-neutral-300 text-neutral-900 font-semibold rounded-lg hover:border-neutral-400 hover:bg-neutral-50 transition-colors"
