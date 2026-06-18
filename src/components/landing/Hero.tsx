@@ -50,7 +50,7 @@ export function Hero() {
             className="animate-fade-in-up animation-delay-300 flex flex-col sm:flex-row gap-4 mt-8"
           >
             <a 
-              href="/signup"
+              href="/auth/signup"
               className="px-8 py-3 bg-primary-500 text-white font-semibold rounded-lg hover:bg-primary-600 transition-colors"
             >
               Get Started
