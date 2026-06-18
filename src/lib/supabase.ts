@@ -12,8 +12,9 @@ function getSupabase(): SupabaseClient {
 }
 
 // Lazy proxy — only crashes at runtime if env vars are missing, not at import time
-export const supabase = new Proxy({} as SupabaseClient, {
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export const supabase = new Proxy({} as any, {
   get(_target, prop) {
-    return (getSupabase() as Record<string | symbol, unknown>)[prop];
+    return (getSupabase() as any)[prop];
   },
 });
